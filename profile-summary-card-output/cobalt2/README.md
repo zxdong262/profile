@@ -52,13 +52,3 @@
 ```
 
     
-
----
-
-![](./4-productive-time.svg)
-
-```
-![](https://raw.githubusercontent.com/zxdong262/profile/master/profile-summary-card-output/cobalt2/4-productive-time.svg)
-```
-
-    
